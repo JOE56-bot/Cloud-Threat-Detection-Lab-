@@ -352,7 +352,7 @@ Each case study documents:
 
 # 👨‍💻 Author
 
-**Your Name**
+**Jose van Schalkwyk**
 
 Aspiring Detection Engineer | Threat Hunter | Purple Team Practitioner
 
